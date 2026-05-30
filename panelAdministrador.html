@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Alisos Rugby Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <nav class="nav">
+        <img src="imagen/images.jpeg" alt="LogoAlisos" width="46" height="46">
+                <div>
+                    <span>Los Alisos</span><br>
+                    <small>Gestión de Socios</small>
+                </div>
+                <button id="btnCerrarSec" class="btn btn-dark"><a href="login-index.html" class="sinSubrayado">Cerrar Sesión</a></button>     
+    </nav>
+</head>
+<body>
+    <br>
+    <div class="text-center">
+    <button id="btnAgregarSocio" class="btn btn-success btn-nuv-soc">+ Nuevo Socio</button>
+    </div>
+    <div class="container">
+                <div class="div-contador">
+                    <div class="admin-panel">
+                        <h4>Total Socios</h4>
+                    <div>X</div>
+                    </div>
+                    <div class="admin-panel">
+                        <h4>Socios Cuota al Día</h4>
+                        <div>X</div>
+                    </div>
+                    <div class="admin-panel">
+                        <h4>Socios Cuota Union al Día</h4>
+                        <div>X</div>
+                    </div>
+                </div>
+    </div>
+    <input type="text" id="buscarSocio" placeholder="Buscar socio por nombre, DNI o posicion.." class="form-control mb-3">
+        <select class="division">
+            <option>Todas las divisiones..</option>
+            <option>Infantil</option>
+            <option>Juvenil</option>
+            <option>Femenino</option>
+            <option>Plantel Superior</option>
+        </select>
+        <br>
+        <div class="container table">
+            <table class="table table-striped ">
+                <thead>
+                    <tr>
+                        <th>Socio</th>                        
+                        <th>División</th>
+                        <th>Posición</th>
+                        <th>Cuota Societaria</th>
+                        <th>Cuota Unión</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaSocios">
+                    <!-- Aquí se agregarán los socios dinámicamente -->
+                </tbody>
+            </table>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    
+    <footer class="text-center mt-5">
+        <p> &copy;2019 Los Alisos Rugby Club. Todos los derechos reservados <br>
+        By Maidana Mauro - Medina Mauricio -Leandro Veliz <br>
+        Since 2026</p>
+    </footer>
+</body>
+
+</html>
